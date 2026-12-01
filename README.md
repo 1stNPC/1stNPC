@@ -24,5 +24,5 @@ New Era University
 
 ## 📫 Contact Me
 
-- **LinkedIn:** [LinkedIn Profile](LINKEDIN_PROFILE_LINK)
+- **LinkedIn:** [LinkedIn Profile](www.linkedin.com/in/kenchie-cabug-os-949532453)
 - **Email:** [kenchieangiyonglingkod@gmail.com](kenchieangiyonglingkod"gmail.com)
