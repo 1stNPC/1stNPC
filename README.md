@@ -24,5 +24,5 @@ New Era University
 
 ## 📫 Contact Me
 
-- **LinkedIn:** [LinkedIn Profile](www.linkedin.com/in/kenchie-cabug-os-949532453)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/wild-grills-949532453/)
 - **Email:** [kenchieangiyonglingkod@gmail.com](kenchieangiyonglingkod"gmail.com)
