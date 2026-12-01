@@ -26,4 +26,4 @@ New Era University
 ## 📫 Contact Me
 
 - **LinkedIn:** [LinkedIn Profile](LINKEDIN_PROFILE_LINK)
-- **Email:** [juandelacruz@gmail.com](mailto:juandelacruz@gmail.com)
+- **Email:** [kenchieangiyonglingkod@gmail.com](kenchieangiyonglingkod"gmail.com)
