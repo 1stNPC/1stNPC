@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am Kenchie Cordero Cabug-os, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
+I am Kenchie Cordero Cabug-os, an aspiring IT professional with a strong interest in coding and database management. I enjoy solving complex problems, developing efficient solutions, and continuously improving my technical skills. My passion for technology began when I pursued a Bachelor of Science in Information Technology (BSIT).
 
 ## 🎓 Education
 
